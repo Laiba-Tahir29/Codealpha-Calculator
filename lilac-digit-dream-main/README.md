@@ -1,29 +1,35 @@
-# CodeAlpha Calculator
+# Project Name
 
-A simple, responsive calculator web application.
+A modern web application built with React, TypeScript, and Tailwind CSS.
 
-## Features
+## Getting Started
 
-- Basic arithmetic operations (+, -, ×, ÷ )
-- Responsive design
-- Clear and delete functionality
-- Decimal support
+Prerequisites: Node.js & npm
 
+```sh
+# Clone the repository
+git clone <YOUR_GIT_URL>
 
+# Navigate to the project directory
+cd <YOUR_PROJECT_NAME>
 
-## Installation
+# Install dependencies
+npm i
 
-1. Clone the repository:
-```bash
-git clone https://github.com/Laiba-Tahir29/CodeAlpha_Calculator.git
+# Start the development server
+npm run dev
 ```
 
-2. Open `index.html` in your browser
+## Technologies
 
-## Usage
+This project uses:
 
-Click buttons to perform calculations. Press "=" for result, "C" to clear.
+- Vite
+- TypeScript
+- React
+- shadcn-ui
+- Tailwind CSS
 
-## Author
+## Deployment
 
-Laiba Tahir
+For deployment instructions, see your hosting provider's documentation.
