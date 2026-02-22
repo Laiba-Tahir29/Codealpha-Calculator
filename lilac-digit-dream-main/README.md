@@ -1,35 +1,44 @@
-# Project Name
+# 🖩 Basic Calculator
 
-A modern web application built with React, TypeScript, and Tailwind CSS.
+A simple calculator built using **HTML**, **JavaScript**, and **Tailwind CSS** for all the styling.
 
-## Getting Started
+## ✨ Features
 
-Prerequisites: Node.js & npm
+- Supports basic arithmetic operations:
+  - Addition (`+`)
+  - Subtraction (`-`)
+  - Multiplication (`*`)
+  - Division (`/`)
+- Clear (`C`) and Undo (`←`) functionality
+- Fully styled and responsive using **Tailwind CSS**
+- Real-time calculation display
 
-```sh
-# Clone the repository
-git clone <YOUR_GIT_URL>
+## 🛠️ Technologies Used
 
-# Navigate to the project directory
-cd <YOUR_PROJECT_NAME>
+- **HTML** – structure of the calculator  
+- **JavaScript** – calculator logic  
+- **Tailwind CSS** – all styling and responsive design  
 
-# Install dependencies
-npm i
+## 🚀 How to Run
 
-# Start the development server
+### If using Node / Vite:
+
+1. Clone the repository:  
+   ```bash
+   git clone https://github.com/Laiba-Tahir29/Codealpha-Calculator.git
+
+2.Enter the project folder:
+
+cd Codealpha-Calculator
+
+3.Install dependencies:
+
+npm install
+
+4.Start the development server:
+
 npm run dev
-```
 
-## Technologies
 
-This project uses:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## Deployment
-
-For deployment instructions, see your hosting provider's documentation.
+## Author
+-Laiba Tahir
